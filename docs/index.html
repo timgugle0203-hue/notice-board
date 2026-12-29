@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공지 모아보기</title>
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#17212b;--sub:#5b6875;--line:#dde3e8;--main:#00508f;--soft:#e4eef7;--food:#9a4a00;--foodsoft:#fbecdc;--hot:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#11161b;--card:#1a2128;--ink:#e8edf1;--sub:#9dabb8;--line:#2d3740;--main:#8fc2f0;--soft:#1f3244;--food:#f0b27a;--foodsoft:#3b2a1a;--hot:#ff9a90}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+.wrap{max-width:1120px;margin:auto;padding:28px 16px 60px}
+h1{font-size:26px;margin:0}h2{font-size:19px;margin:0 0 12px}
+#status{color:var(--sub);font-size:14px;margin:4px 0 16px}.bad{color:var(--hot)}
+#q{width:100%;padding:12px 14px;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;margin-bottom:24px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.chips button{font:inherit;font-size:14px;min-height:36px;padding:5px 12px;border:1px solid var(--line);border-radius:18px;background:var(--card);color:inherit;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+ul{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:10px}
+li{padding:13px 16px;border-top:1px solid var(--line)}li:first-child{border-top:0}
+li>a{color:inherit;text-decoration:none;font-weight:600}li>a:hover{text-decoration:underline}
+:focus-visible{outline:2px solid var(--main);outline-offset:2px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;color:var(--sub);font-size:13px;margin-top:5px}
+.meta a{color:inherit}.tag{padding:1px 7px;border-radius:4px;background:var(--soft);color:var(--main)}
+.food .tag{background:var(--foodsoft);color:var(--food)}.new,.soon{color:var(--hot);font-weight:700}
+.more{display:block;width:100%;min-height:44px;margin-top:8px;font:inherit;font-size:15px;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;cursor:pointer}.more[hidden]{display:none}
+.empty{color:var(--sub)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>공지 모아보기</h1>
+<p id="status"></p>
+<input id="q" type="search" placeholder="제목이나 기관 이름으로 찾기" aria-label="제목이나 기관 이름으로 찾기">
+<div class="cols">
+<section><h2>부산대 공지</h2><div class="chips" id="pnuChips"></div><ul id="pnu"></ul><button class="more" id="pnuMore"></button></section>
+<section class="food"><h2>식품 공모전·활동</h2><div class="chips" id="foodChips"></div><ul id="food"></ul><button class="more" id="foodMore"></button></section>
+</div>
+</div>
+<script src="data.js"></script>
+<script>
+const D = window.NOTICES || {items: [], sources: {}};
+const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+const daysTo = d => Math.round((Date.parse(d) - Date.parse(today)) / 864e5);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+const link = (url, text) => { const a = el("a", "", text); if (/^https:\/\//.test(url)) a.href = url; a.target = "_blank"; a.rel = "noopener"; return a; };
+const isNew = i => { const d = i.source === "부산대" ? i.date : i.firstSeen; return d && daysTo(d) >= -2; };
+
+const pnu = D.items.filter(i => i.source === "부산대").sort((a, b) => b.date.localeCompare(a.date));
+// 두 사이트에 같은 제목으로 올라온 공모전은 한 줄로 합칩니다.
+const merged = new Map();
+for (const i of D.items.filter(i => i.source !== "부산대" && (!i.deadline || daysTo(i.deadline) >= 0))) {
+  const key = i.title.replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
+  if (merged.has(key)) merged.get(key).links.push(i); else merged.set(key, {...i, links: [i]});
+}
+const food = [...merged.values()].sort((a, b) => (a.deadline || "9").localeCompare(b.deadline || "9"));
+
+const SHOW = 5; // 처음에 보여줄 글 수
+const open = {pnu: false, food: false};
+const state = {pnu: "전체", food: "전체"};
+const boards = {
+  pnu: {items: pnu, tabs: ["전체", "멘토", "공모전", "학술대회", "해외프로그램", "현장실습·인턴", "기타"], has: (i, t) => i.category === t},
+  food: {items: food, tabs: ["전체", "공모전", "서포터즈·체험단", "인턴십", "해외 인턴십·프로그램", "봉사활동", "교육과정", "기타 활동"], has: (i, t) => i.category === t},
+};
+function draw() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  for (const [name, b] of Object.entries(boards)) {
+    const found = b.items.filter(i => (i.title + " " + i.org).toLowerCase().includes(q));
+    const inTab = t => found.filter(i => t === "전체" || b.has(i, t));
+    document.getElementById(name + "Chips").replaceChildren(...b.tabs.filter(t => t === "전체" || name === "pnu" || b.items.some(i => b.has(i, t))).map(t => {
+      const btn = el("button", "", `${t} ${inTab(t).length}`);
+      btn.setAttribute("aria-pressed", state[name] === t);
+      btn.onclick = () => { state[name] = t; open[name] = false; draw(); document.querySelector(`#${name}Chips [aria-pressed=true]`).focus(); };
+      return btn;
+    }));
+    const all = inTab(state[name]), more = document.getElementById(name + "More");
+    more.hidden = all.length <= SHOW;
+    more.textContent = open[name] ? "접기" : `${all.length - SHOW}개 더 보기`;
+    more.setAttribute("aria-expanded", open[name]);
+    more.onclick = () => { open[name] = !open[name]; draw(); };
+    const rows = (open[name] ? all : all.slice(0, SHOW)).map(i => {
+      const li = el("li"), meta = el("div", "meta");
+      li.append(link(i.url, i.title), meta);
+      if (isNew(i)) meta.append(el("span", "new", "새 글"));
+      if (name === "pnu") meta.append(el("span", "tag", i.category), el("span", "", i.date));
+      else {
+        meta.append(el("span", "tag", i.category));
+        for (const l of i.links) meta.append(link(l.url, l.source));
+        const n = i.deadline ? daysTo(i.deadline) : null;
+        meta.append(el("span", n !== null && n <= 7 ? "soon" : "", n === null ? "마감일 미정" : n === 0 ? "오늘 마감" : `${n}일 남음 (${i.deadline})`));
+      }
+      meta.append(el("span", "", i.org));
+      if (i.need) meta.append(el("span", "", i.need));
+      return li;
+    });
+    document.getElementById(name).replaceChildren(...(rows.length ? rows : [el("li", "empty", "해당하는 글이 없습니다.")]));
+  }
+}
+document.getElementById("q").oninput = draw;
+const st = document.getElementById("status");
+st.textContent = D.updated ? `마지막 확인 ${D.updated.slice(0, 16).replace("T", " ")}` : "아직 수집한 글이 없습니다.";
+for (const [n, s] of Object.entries(D.sources)) if (!s.ok) st.append(el("span", "bad", ` · ${n} 확인 실패${s.updated ? `, ${s.updated.slice(0, 10)} 자료를 표시 중` : ""}`));
+draw();
+</script>
+</body>
+</html>
