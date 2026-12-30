@@ -1,20 +1,20 @@
 window.NOTICES = {
- "updated": "2026-12-29T14:28+09:00",
+ "updated": "2026-12-30T11:40+09:00",
  "sources": {
   "부산대": {
    "ok": true,
-   "updated": "2026-12-29T14:28+09:00",
-   "read": 79
+   "updated": "2026-12-30T11:40+09:00",
+   "read": 86
   },
   "위비티": {
    "ok": true,
-   "updated": "2026-12-29T14:28+09:00",
-   "read": 285
+   "updated": "2026-12-30T11:40+09:00",
+   "read": 299
   },
   "링커리어": {
    "ok": true,
-   "updated": "2026-12-29T14:28+09:00",
-   "read": 2384
+   "updated": "2026-12-30T11:40+09:00",
+   "read": 2399
   }
  },
  "items": [
@@ -47,6 +47,106 @@ window.NOTICES = {
    "pinned": true,
    "category": "기타",
    "firstSeen": ""
+  },
+  {
+   "source": "부산대",
+   "title": "[서울대학교 평생교육원] SNU AI 데이터 분석 아카데미 8기 과정 안내",
+   "org": "학생과",
+   "date": "2026-12-30",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513167",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "부산대",
+   "title": "[서울대학교 평생교육원] 2027년 상반기 SNU 연구방법론 아카데미 운영 안내",
+   "org": "학생과",
+   "date": "2026-12-30",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513166",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "부산대",
+   "title": "[학생성공개발원] 자기소개서 1:1 클리닉 참가자 모집",
+   "org": "학생성공개발원행정실",
+   "date": "2026-12-30",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513164",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "부산대",
+   "title": "[글로컬대학 30] 'DH 다가가기 II: 인문 데이터 분석 실습' 비교과 프로그램 운영 안내",
+   "org": "디지털인문학센터",
+   "date": "2026-12-30",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513163",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "부산대",
+   "title": "부산대학교 연구처 일용근로 학생 모집 공고(27.1.6.~1.12, 5일간)",
+   "org": "연구진흥과",
+   "date": "2026-12-29",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513158",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "부산대",
+   "title": "[학사과] 2027학년도 1학기 교류 수학 안내(부산외국어대학교)",
+   "org": "학사과",
+   "date": "2026-12-29",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513151",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "부산대",
+   "title": "[학사과] 2027학년도 1학기 교류 수학 안내(전남대학교)",
+   "org": "학사과",
+   "date": "2026-12-29",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513150",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "부산대",
+   "title": "2027학년도 대학생활원 밀양캠퍼스분원 모집요강 공고",
+   "org": "대학생활원 밀양캠퍼스 분원",
+   "date": "2026-12-29",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513148",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "부산대",
+   "title": "2027학년도 1학기 학자금대출 기본계획 안내",
+   "org": "학생과",
+   "date": "2026-12-29",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513147",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "부산대",
+   "title": "[AI융합교육원] 비전공자를 위한 제1회 PNU 코드플레이스 프로그래밍 경진대회 참가자 모집 (~1/8(금))",
+   "org": "AI융합교육원",
+   "date": "2026-12-29",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513146",
+   "pinned": false,
+   "category": "공모전",
+   "firstSeen": "2026-12-30"
   },
   {
    "source": "부산대",
@@ -530,16 +630,6 @@ window.NOTICES = {
   },
   {
    "source": "부산대",
-   "title": "[인권센터] 『2026년 PNU 성·인권 실태조사』 실시",
-   "org": "인권센터",
-   "date": "2026-12-11",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512746",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
    "title": "[식품의약품안전처] 제14기 의약품안전지킴이 모집 안내",
    "org": "학생과",
    "date": "2026-12-08",
@@ -564,16 +654,6 @@ window.NOTICES = {
    "org": "대학생활원 양산캠퍼스 분원",
    "date": "2026-12-07",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512677",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
-   "title": "[시설과] 2026년 하반기 저수조(물탱크) 청소에 따른 급수 공급 중단 안내",
-   "org": "시설과",
-   "date": "2026-12-07",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512673",
    "pinned": false,
    "category": "기타",
    "firstSeen": ""
@@ -799,20 +879,19 @@ window.NOTICES = {
    "firstSeen": ""
   },
   {
-   "source": "부산대",
-   "title": "[학생과] 2026년도 2학기 국가근로장학금 동계방학 집중근로(교외) 신청 안내",
-   "org": "학생과",
-   "date": "2026-10-30",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1511848",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
+   "source": "위비티",
+   "title": "2026 제 2회 김복남맥주 BOK PLAY 영상공모전",
+   "org": "주식회사 맛쎈푸드",
+   "deadline": "2027-03-01",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113138",
+   "category": "공모전",
+   "firstSeen": "2026-12-30"
   },
   {
    "source": "위비티",
    "title": "2027 상주곶감축제 상주 곶감 디저트 다식 경연대회",
    "org": "상주시",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113028",
    "category": "공모전",
    "firstSeen": ""
@@ -821,7 +900,7 @@ window.NOTICES = {
    "source": "위비티",
    "title": "왕건카레 AI 숏폼 공모전",
    "org": "왕건카레",
-   "deadline": "2027-01-11",
+   "deadline": "2027-01-12",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112965",
    "category": "공모전",
    "firstSeen": ""
@@ -830,7 +909,7 @@ window.NOTICES = {
    "source": "위비티",
    "title": "봄날엔 Ai런 맛 어때 공모전",
    "org": "봄날엔",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112785",
    "category": "공모전",
    "firstSeen": ""
@@ -839,7 +918,7 @@ window.NOTICES = {
    "source": "위비티",
    "title": "닭도리탕은 도리당 연말 사진리뷰 공모전",
    "org": "주식회사 도리당",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112717",
    "category": "공모전",
    "firstSeen": ""
@@ -848,10 +927,19 @@ window.NOTICES = {
    "source": "위비티",
    "title": "제1회 푸슐랭 짧은 글 공모전",
    "org": "푸슐랭",
-   "deadline": "2026-12-31",
+   "deadline": "2027-01-01",
    "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112613",
    "category": "공모전",
    "firstSeen": ""
+  },
+  {
+   "source": "링커리어",
+   "title": "[미국인턴/캘리포니아] BCD FOOD, INC. Line Coordinator & Team Lead 인턴 채용",
+   "org": "BCD FOOD, INC. (BCD Tofu House)",
+   "deadline": "2027-03-29",
+   "url": "https://linkareer.com/activity/374356",
+   "category": "해외 인턴십·프로그램",
+   "firstSeen": "2026-12-30"
   },
   {
    "source": "링커리어",
@@ -1242,6 +1330,15 @@ window.NOTICES = {
   },
   {
    "source": "링커리어",
+   "title": "충남 AI 기술창업 오픈클래스 참가자 모집 | 전액 무료·에어팟 및 스타벅스 추첨",
+   "org": "리다",
+   "deadline": "2027-01-31",
+   "url": "https://linkareer.com/activity/373931",
+   "category": "교육과정",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "링커리어",
    "title": "메바쥬 빵 메이트 ‘또바쥬’ 13기 모집",
    "org": "메바쥬",
    "deadline": "2026-12-31",
@@ -1319,15 +1416,6 @@ window.NOTICES = {
    "deadline": "2027-09-30",
    "url": "https://linkareer.com/activity/243120",
    "category": "해외 인턴십·프로그램",
-   "firstSeen": ""
-  },
-  {
-   "source": "링커리어",
-   "title": "떡제조기능사",
-   "org": "천안여성인력개발센터",
-   "deadline": "2026-12-29",
-   "url": "https://linkareer.com/activity/353887",
-   "category": "교육과정",
    "firstSeen": ""
   },
   {
