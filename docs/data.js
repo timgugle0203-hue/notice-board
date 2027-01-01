@@ -1,20 +1,20 @@
 window.NOTICES = {
- "updated": "2026-12-31T11:39+09:00",
+ "updated": "2027-01-01T11:43+09:00",
  "sources": {
   "부산대": {
    "ok": true,
-   "updated": "2026-12-31T11:39+09:00",
-   "read": 83
+   "updated": "2027-01-01T11:43+09:00",
+   "read": 71
   },
   "위비티": {
    "ok": true,
-   "updated": "2026-12-31T11:39+09:00",
-   "read": 311
+   "updated": "2027-01-01T11:43+09:00",
+   "read": 249
   },
   "링커리어": {
    "ok": true,
-   "updated": "2026-12-31T11:39+09:00",
-   "read": 2405
+   "updated": "2027-01-01T11:43+09:00",
+   "read": 2207
   }
  },
  "items": [
@@ -70,13 +70,23 @@ window.NOTICES = {
   },
   {
    "source": "부산대",
-   "title": "외국인 유학생을 위한 해외결제플랫폼(Alipay, PayPal 등) 등록금 납부방식 도입 안내",
-   "org": "재무과",
-   "date": "2026-06-29",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1509643",
-   "pinned": true,
+   "title": "교섭요구 사실의 공고문",
+   "org": "총무과",
+   "date": "2026-12-31",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513186",
+   "pinned": false,
    "category": "기타",
-   "firstSeen": ""
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "source": "부산대",
+   "title": "[EES융합전공] 2026학년도 하반기 EES융합전공 마이크로디그리 이수인증신청 안내",
+   "org": "에너지신산업부산대학교사업단",
+   "date": "2026-12-31",
+   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1513185",
+   "pinned": false,
+   "category": "기타",
+   "firstSeen": "2027-01-01"
   },
   {
    "source": "부산대",
@@ -370,16 +380,6 @@ window.NOTICES = {
   },
   {
    "source": "부산대",
-   "title": "[입학과] 2027학년도 정시모집 입시 관련 아르바이트생 모집 공고",
-   "org": "입학과",
-   "date": "2026-12-22",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512994",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
    "title": "[국제처][정규파견] 2027학년도 1학기 정규학기 해외파견 자비 프로그램 선발 안내",
    "org": "국제협력실",
    "date": "2026-12-22",
@@ -490,52 +490,12 @@ window.NOTICES = {
   },
   {
    "source": "부산대",
-   "title": "[앵커사업단] 2026학년도 하반기 파워반도체 공유대학 모집 안내(1차) 소재트랙(~12/23)",
-   "org": "미래신산업실",
-   "date": "2026-12-18",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512928",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
-   "title": "[효원상담원] 연말을 의미있게 보낼 수 있는 심리기술 훈련 8차 (12월 21일까지 신청)",
-   "org": "효원상담원",
-   "date": "2026-12-18",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512927",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
-   "title": "[효원상담원] 손 끝으로 측정하는 나의 스트레스 지수 '맥파 검사' 신청 안내",
-   "org": "효원상담원",
-   "date": "2026-12-17",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512922",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
    "title": "[효원상담원] 2026 겨울방학 MGT 온라인 특강 안내",
    "org": "효원상담원",
    "date": "2026-12-17",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512917",
    "pinned": false,
    "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
-   "title": "[국제처] [홍보] [SAF Korea] 2027년 봄학기 SAF 프로그램 대면 설명회 안내",
-   "org": "국제협력실",
-   "date": "2026-12-17",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512916",
-   "pinned": false,
-   "category": "해외프로그램",
    "firstSeen": ""
   },
   {
@@ -590,30 +550,10 @@ window.NOTICES = {
   },
   {
    "source": "부산대",
-   "title": "[커넥츠 주식회사] AI 신약 설계 공모전(CUBE 2027) 안내",
-   "org": "학생과",
-   "date": "2026-12-15",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512814",
-   "pinned": false,
-   "category": "공모전",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
    "title": "[DB김준기문화재단] 2027 제17회 DB보험금융공모전(IFC) 안내",
    "org": "학생과",
    "date": "2026-12-15",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512813",
-   "pinned": false,
-   "category": "공모전",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
-   "title": "[앵커사업단] 2026 반도체 특허 경진대회 모집(~12/18)",
-   "org": "미래신산업실",
-   "date": "2026-12-14",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512779",
    "pinned": false,
    "category": "공모전",
    "firstSeen": ""
@@ -644,16 +584,6 @@ window.NOTICES = {
    "org": "학생과",
    "date": "2026-12-11",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512755",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
-   "title": "[식품의약품안전처] 제14기 의약품안전지킴이 모집 안내",
-   "org": "학생과",
-   "date": "2026-12-08",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512696",
    "pinned": false,
    "category": "기타",
    "firstSeen": ""
@@ -700,36 +630,6 @@ window.NOTICES = {
   },
   {
    "source": "부산대",
-   "title": "[영도구 도서관] 2027년 영도도서관 남항분관 겨울방학 「English Mentor」 모집 안내",
-   "org": "학생과",
-   "date": "2026-12-01",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512590",
-   "pinned": false,
-   "category": "멘토",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
-   "title": "[부산광역시] 2026년「청년문화예술패스」 블랙프라이데이 이벤트 안내",
-   "org": "학생과",
-   "date": "2026-12-01",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512549",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
-   "title": "[낙동아트센터] 낙동아트센터 SNS 서포터즈(NAC Friends) 3기 모집 공고",
-   "org": "학생과",
-   "date": "2026-12-01",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512546",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
    "title": "[반특대/앵커] 2027 WINTER 반도체 공정캠프 학생 모집 (~12/11)",
    "org": "미래신산업실",
    "date": "2026-11-30",
@@ -754,16 +654,6 @@ window.NOTICES = {
    "org": "학생과",
    "date": "2026-11-23",
    "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512391",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
-   "title": "[2027 충청권 하계세계대학경기대회 조직위원회] 「2027 충청 유니버시아드대회」 성화봉송 주자 공개모집 안내",
-   "org": "학생과",
-   "date": "2026-11-23",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512369",
    "pinned": false,
    "category": "기타",
    "firstSeen": ""
@@ -820,16 +710,6 @@ window.NOTICES = {
   },
   {
    "source": "부산대",
-   "title": "'26 부산대 교육수요자 만족도 조사 참여 안내(PCSI)_400명 추첨 모바일 쿠폰 증정",
-   "org": "교육인증원",
-   "date": "2026-11-09",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512056",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
    "title": "[농어촌 특별활동] 2026학년도 2학기 한국장학재단 농어촌 특별활동 프로그램 멘토 모집 안내(동계방학)",
    "org": "학생과",
    "date": "2026-11-03",
@@ -847,6 +727,15 @@ window.NOTICES = {
    "pinned": false,
    "category": "기타",
    "firstSeen": ""
+  },
+  {
+   "source": "위비티",
+   "title": "[피자먹다] 생성형 AI 영상 공모전 - 1인 피자 과거시험",
+   "org": "(주)피자이노베이션 (피자먹다)",
+   "deadline": "2027-02-01",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113180",
+   "category": "공모전",
+   "firstSeen": "2027-01-01"
   },
   {
    "source": "위비티",
@@ -877,15 +766,6 @@ window.NOTICES = {
   },
   {
    "source": "위비티",
-   "title": "2027 상주곶감축제 상주 곶감 디저트 다식 경연대회",
-   "org": "상주시",
-   "deadline": "2027-01-01",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113028",
-   "category": "공모전",
-   "firstSeen": ""
-  },
-  {
-   "source": "위비티",
    "title": "왕건카레 AI 숏폼 공모전",
    "org": "왕건카레",
    "deadline": "2027-01-12",
@@ -894,31 +774,13 @@ window.NOTICES = {
    "firstSeen": ""
   },
   {
-   "source": "위비티",
-   "title": "봄날엔 Ai런 맛 어때 공모전",
-   "org": "봄날엔",
-   "deadline": "2027-01-01",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112785",
-   "category": "공모전",
-   "firstSeen": ""
-  },
-  {
-   "source": "위비티",
-   "title": "닭도리탕은 도리당 연말 사진리뷰 공모전",
-   "org": "주식회사 도리당",
-   "deadline": "2027-01-01",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112717",
-   "category": "공모전",
-   "firstSeen": ""
-  },
-  {
-   "source": "위비티",
-   "title": "제1회 푸슐랭 짧은 글 공모전",
-   "org": "푸슐랭",
-   "deadline": "2027-01-01",
-   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=112613",
-   "category": "공모전",
-   "firstSeen": ""
+   "source": "링커리어",
+   "title": "CJ Foodville USA 미주법인 SCM(유통공급망관리) 채용",
+   "org": "CJ Foodville USA, Inc.",
+   "deadline": "2027-03-31",
+   "url": "https://linkareer.com/activity/374811",
+   "category": "인턴십",
+   "firstSeen": "2027-01-01"
   },
   {
    "source": "링커리어",
@@ -1160,15 +1022,6 @@ window.NOTICES = {
   },
   {
    "source": "링커리어",
-   "title": "[식품 브랜드 신사업] 콘텐츠 마케팅 인턴",
-   "org": "라포랩스",
-   "deadline": "2027-02-10",
-   "url": "https://linkareer.com/activity/363954",
-   "category": "인턴십",
-   "firstSeen": ""
-  },
-  {
-   "source": "링커리어",
    "title": "[오비맥주] 광주공장 기술직 정규직 전환형 인턴 채용",
    "org": "오비맥주",
    "deadline": "2027-02-10",
@@ -1308,15 +1161,6 @@ window.NOTICES = {
   },
   {
    "source": "링커리어",
-   "title": "메바쥬 빵 메이트 ‘또바쥬’ 13기 모집",
-   "org": "메바쥬",
-   "deadline": "2026-12-31",
-   "url": "https://linkareer.com/activity/370814",
-   "category": "서포터즈·체험단",
-   "firstSeen": ""
-  },
-  {
-   "source": "링커리어",
    "title": "카페&베이커리페어의 공식 서포터즈 카베러를 찾습니다!",
    "org": "카페&베이커리페어",
    "deadline": "2027-01-19",
@@ -1332,15 +1176,6 @@ window.NOTICES = {
    "url": "https://linkareer.com/activity/367175",
    "category": "서포터즈·체험단",
    "firstSeen": ""
-  },
-  {
-   "source": "링커리어",
-   "title": "충남 AI 기술창업 오픈클래스 참가자 모집 | 전액 무료·에어팟 및 스타벅스 추첨",
-   "org": "리다",
-   "deadline": "2027-01-31",
-   "url": "https://linkareer.com/activity/373931",
-   "category": "교육과정",
-   "firstSeen": "2026-12-30"
   },
   {
    "source": "링커리어",
@@ -1380,6 +1215,15 @@ window.NOTICES = {
   },
   {
    "source": "링커리어",
+   "title": "충남 AI 기술창업 오픈클래스 참가자 모집 | 전액 무료·에어팟 및 스타벅스 추첨",
+   "org": "리다",
+   "deadline": "2027-01-31",
+   "url": "https://linkareer.com/activity/373931",
+   "category": "교육과정",
+   "firstSeen": "2026-12-30"
+  },
+  {
+   "source": "링커리어",
    "title": "조지아 유명 와이너리에서 조지아 스타일의 와인을 배우며 발룬테이너로 살아보기",
    "org": "한국갭이어",
    "deadline": "2030-12-31",
@@ -1398,12 +1242,21 @@ window.NOTICES = {
   },
   {
    "source": "링커리어",
-   "title": "[한국식품정보원] 다양한 이벤트와 함께 알뜰하게 식품안전기사(필답형) 준비하자~",
-   "org": "한국식품정보원",
-   "deadline": "2026-12-31",
-   "url": "https://linkareer.com/activity/324967",
-   "category": "교육과정",
-   "firstSeen": ""
+   "title": "국밥도 명징하게 직조될 수 있다 - 잇업 음식평 공모전",
+   "org": "잇업",
+   "deadline": "2027-02-05",
+   "url": "https://linkareer.com/activity/374836",
+   "category": "공모전",
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "source": "링커리어",
+   "title": "[피자먹다] 생성형 AI 영상 공모전 1인 피자 과거시험",
+   "org": "㈜피자이노베이션",
+   "deadline": "2027-01-31",
+   "url": "https://linkareer.com/activity/374790",
+   "category": "공모전",
+   "firstSeen": "2027-01-01"
   },
   {
    "source": "링커리어",
@@ -1425,46 +1278,10 @@ window.NOTICES = {
   },
   {
    "source": "링커리어",
-   "title": "봄날엔 [봄날엔, Ai런 맛 어때?] 공모전",
-   "org": "봄날엔",
-   "deadline": "2026-12-31",
-   "url": "https://linkareer.com/activity/370102",
-   "category": "공모전",
-   "firstSeen": ""
-  },
-  {
-   "source": "링커리어",
-   "title": "2027 상주곶감축제 상주곶감 디저트 다식 경연대회",
-   "org": "상주시곶감축제추진위원회",
-   "deadline": "2026-12-31",
-   "url": "https://linkareer.com/activity/372771",
-   "category": "공모전",
-   "firstSeen": ""
-  },
-  {
-   "source": "링커리어",
-   "title": "2027 상주곶감축제 상주 곶감 디저트 다식 경연대회",
-   "org": "상주시",
-   "deadline": "2026-12-31",
-   "url": "https://linkareer.com/activity/372681",
-   "category": "공모전",
-   "firstSeen": ""
-  },
-  {
-   "source": "링커리어",
    "title": "[왕건카레] 전국 AI 숏폼 공모전",
    "org": "수라메이커즈",
    "deadline": "2027-01-11",
    "url": "https://linkareer.com/activity/371109",
-   "category": "공모전",
-   "firstSeen": ""
-  },
-  {
-   "source": "링커리어",
-   "title": "닭도리탕은 도리당, 사진리뷰 공모전",
-   "org": "주식회사 도리당",
-   "deadline": "2026-12-31",
-   "url": "https://linkareer.com/activity/368916",
    "category": "공모전",
    "firstSeen": ""
   },
