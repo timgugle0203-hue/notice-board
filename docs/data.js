@@ -1,20 +1,20 @@
 window.NOTICES = {
- "updated": "2027-01-01T11:43+09:00",
+ "updated": "2027-01-02T11:42+09:00",
  "sources": {
   "부산대": {
    "ok": true,
-   "updated": "2027-01-01T11:43+09:00",
-   "read": 71
+   "updated": "2027-01-02T11:42+09:00",
+   "read": 69
   },
   "위비티": {
    "ok": true,
-   "updated": "2027-01-01T11:43+09:00",
-   "read": 249
+   "updated": "2027-01-02T11:42+09:00",
+   "read": 267
   },
   "링커리어": {
    "ok": true,
-   "updated": "2027-01-01T11:43+09:00",
-   "read": 2207
+   "updated": "2027-01-02T11:42+09:00",
+   "read": 2197
   }
  },
  "items": [
@@ -480,16 +480,6 @@ window.NOTICES = {
   },
   {
    "source": "부산대",
-   "title": "[효원상담원] 27년도를 준비하며, 주제별 집단상담 안내드립니다.",
-   "org": "효원상담원",
-   "date": "2026-12-18",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1512932",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
-  },
-  {
-   "source": "부산대",
    "title": "[효원상담원] 2026 겨울방학 MGT 온라인 특강 안내",
    "org": "효원상담원",
    "date": "2026-12-17",
@@ -719,14 +709,22 @@ window.NOTICES = {
    "firstSeen": ""
   },
   {
-   "source": "부산대",
-   "title": "[부산대소식 11월호] 부산대 수시 지원자 내신 성적 상승폭 '거점국립대 1위'",
-   "org": "홍보실",
-   "date": "2026-11-02",
-   "url": "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN095&mode=view&mgr_seq=3&board_seq=1511926",
-   "pinned": false,
-   "category": "기타",
-   "firstSeen": ""
+   "source": "위비티",
+   "title": "2027 한국식품연구원 대학생 서포터즈 푸디 모집",
+   "org": "한국식품연구원",
+   "deadline": "2027-01-15",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113190",
+   "category": "서포터즈·체험단",
+   "firstSeen": "2027-01-02"
+  },
+  {
+   "source": "위비티",
+   "title": "크라운제과 서포터즈 14기 모집",
+   "org": "크라운제과",
+   "deadline": "2027-01-08",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&gbn=view&ix=113188",
+   "category": "서포터즈·체험단",
+   "firstSeen": "2027-01-02"
   },
   {
    "source": "위비티",
